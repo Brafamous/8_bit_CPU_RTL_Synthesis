@@ -1,0 +1,19 @@
+read_verilog rtl/*.v
+
+hierarchy -check -top cpu_top
+
+proc
+opt
+
+fsm
+opt
+
+memory
+opt
+
+techmap
+opt
+
+write_verilog netlist/generic/cpu_top_generic_synth.v
+
+stat

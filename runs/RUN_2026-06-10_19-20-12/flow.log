@@ -1,0 +1,40 @@
+Starting…
+Running 'Verilator.Lint' at 'runs/RUN_2026-06-10_19-20-12/01-verilator-lint'…
+Failed to pre-process input models for linting with Yosys: Command '['/home/famous/.local/bin/yosys', '-p', '\n                    verilog_defines -DUSE_POWER_PINS;\nread_verilog -sv -lib /mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v;\n\n                    blackbox;\n                    write_verilog -noattr -noexpr -nohex -nodec -defparam -blackboxes /mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v;\n                    ']' returned non-zero exit status 1.
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+                    verilog_defines -DUSE_POWER_PINS;
+read_verilog -sv -lib /mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v;
+
+                    blackbox;
+                    write_verilog -noattr -noexpr -nohex -nodec -defparam -blackboxes /mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v;
+                    ' --
+
+1. Executing Verilog-2005 frontend: /mnt/c/BRA
+Parsing SystemVerilog input from `/mnt/c/BRA' to AST representation.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit
+Parsing SystemVerilog input from `FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit' to AST representation.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v
+Parsing SystemVerilog input from `CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v' to AST representation.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog backend.
+ERROR: Can't open output file `/mnt/c/BRA' for writing: Permission denied
+
+Will attempt to load models into linter as-is.
+Logging subprocess to [repr.filename]'runs/RUN_2026-06-10_19-20-12/01-verilator-lint/verilator-lint.log'[/repr.filename]…
+Running 'Checker.LintTimingConstructs' at 'runs/RUN_2026-06-10_19-20-12/02-checker-linttimingconstructs'…
+Check for Lint Timing Errors clear.
+Running 'Checker.LintErrors' at 'runs/RUN_2026-06-10_19-20-12/03-checker-linterrors'…
+1 Lint errors found.

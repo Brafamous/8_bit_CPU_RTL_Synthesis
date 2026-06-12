@@ -1,0 +1,4 @@
+%Error: /mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v:513:40: Can't resolve module reference: 'sky130_fd_sc_hd__udp_pwrgood_pp$PG'
+  513 |     sky130_fd_sc_hd__udp_pwrgood_pp$PG pwrgood_pp0 (pwrgood_pp0_out_X, or0_out_X, VPWR, VGND);
+      |                                        ^~~~~~~~~~~
+%Error: Exiting due to 1 error(s)

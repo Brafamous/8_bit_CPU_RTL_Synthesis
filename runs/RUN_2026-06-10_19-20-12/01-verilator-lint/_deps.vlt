@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/mnt/c/BRA FAMOUS/PROGRAMMING/Verilog/Verilog_codes/8_bit CPU_Design_With_Sythesis/runs/RUN_2026-06-10_19-20-12/tmp/4b0de738bb334c63897ed4f11471b398.bb.v"
